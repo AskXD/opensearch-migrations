@@ -5,11 +5,11 @@
 # Multi-arch: uses TARGETARCH to download the correct tarball
 # ============================================================
 ARG CORRETTO_VERSION=8
-ARG BASE_IMAGE=amazoncorretto:8-alpine
+ARG BASE_IMAGE=amazoncorretto:8-alpine@sha256:46dceb44197567d43d7e2df5563ebfce658a7053e8540a46a6e625ef0276845c
 ARG ES_VERSION
 ARG TARBALL_URL
-ARG DOWNLOADER_IMAGE=amazonlinux:2023
-ARG CONFIG_BUILDER_IMAGE=amazonlinux:2023
+ARG DOWNLOADER_IMAGE=amazonlinux:2023@sha256:0b8460a39462f1efd41152593a6aa68e48b6a203fe45784196656c0792bba11f
+ARG CONFIG_BUILDER_IMAGE=amazonlinux:2023@sha256:0b8460a39462f1efd41152593a6aa68e48b6a203fe45784196656c0792bba11f
 
 # --- Stage 1: Download and extract tarball (AL2023) ---
 FROM ${DOWNLOADER_IMAGE} AS downloader
